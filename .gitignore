@@ -1,33 +1,64 @@
-HELP.md
+# ===============================
+# JAVA
+# ===============================
+*.class
+*.log
+*.ctxt
+
+# ===============================
+# SPRING BOOT
+# ===============================
 target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
 build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### VS Code ###
+# ===============================
+# INTELLIJ IDEA
+# ===============================
+.idea/
+*.iml
+*.iws
+out/
+
+# ===============================
+# VS CODE
+# ===============================
 .vscode/
+
+# ===============================
+# OS FILES
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# ENV FILES
+# ===============================
+.env
+
+# ===============================
+# MAVEN
+# ===============================
+dependency-reduced-pom.xml
+
+# ===============================
+# LOG FILES
+# ===============================
+logs/
+*.log
+
+# ===============================
+# TEMP FILES
+# ===============================
+*.tmp
+*.swp
+
+# ===============================
+# DATABASE (opcional)
+# ===============================
+*.db
+*.sqlite
+
+# ===============================
+# NODE (por si acaso frontend)
+# ===============================
+node_modules/
